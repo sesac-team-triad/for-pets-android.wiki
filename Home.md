@@ -1,4 +1,4 @@
-# Triad / Android ‐ 도와줘 멍냥 🐾
+# Android ‐ 도와줘 멍냥 🐾
 
 # 🔥개발 일정🔥
 
