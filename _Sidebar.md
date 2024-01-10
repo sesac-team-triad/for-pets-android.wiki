@@ -1,4 +1,4 @@
-<h2> 🔥 Project </h2>
+<h2> 🔥 프로젝트 </h2>
   <ul>
    <li><a href="https://docs.google.com/spreadsheets/d/1aqn3eqEhjB4YECW05rnOZtXNhiFDo5zm9sAeHwK_dm4/edit#gid=0">기능 명세서</li>
    <li>디자인 명세서</li>
@@ -11,13 +11,13 @@
   </ul>
 
 
-<h2> 👨‍💻 Conventions </h2>
+<h2> 👨‍💻 컨벤션 </h2>
   <ul>
    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</li>
    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Android Convention</li>
   </ul>
 
 
-<h2> 📅 Daily Scrum </h2>
+<h2> 📅 데일리 스크럼 </h2>
 <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%F0%9F%93%85-Daily-Scrum#week1">Week1</li>
 <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%F0%9F%93%85-Daily-Scrum#week2">Week2</li>
