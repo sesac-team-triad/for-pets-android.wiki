@@ -6,4 +6,5 @@
 
 
 <h2> 📅 Daily Scrum </h2>
-<li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%F0%9F%93%85-Daily-Scrum">Week1</li>
+<li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%F0%9F%93%85-Daily-Scrum#week1">Week1</li>
+<li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%F0%9F%93%85-Daily-Scrum#week2">Week2</li>
