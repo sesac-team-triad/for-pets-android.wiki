@@ -4,6 +4,7 @@
    <li>디자인 명세서</li>
   </ul>
 
+
 <h2> 📢 그라운드 룰 </h2>
   <ul>
    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0" target="_blank">규칙</li>
@@ -13,6 +14,7 @@
 <h2> 👨‍💻 Conventions </h2>
   <ul>
    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</li>
+   <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Git Convention</li>
   </ul>
 
 
