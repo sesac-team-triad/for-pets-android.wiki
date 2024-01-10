@@ -6,7 +6,7 @@
 
 <h3>📢 그라운드 룰</h3>
   <ul>
-    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0" target="_blank">규칙</a></li>
+    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/그라운드-룰#규칙" target="_blank">규칙</a></li>
   </ul>
 
 <h3>👨‍💻 컨벤션들</h3>
