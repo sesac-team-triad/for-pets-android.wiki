@@ -1,3 +1,3 @@
 # 🔥개발 일정
 
-<img width="960" alt="일정" src="https://github.com/sesac-team-triad/for-pets-android/assets/101933903/1953feea-fb8b-4ace-8f6f-8fbd23228354">
+<img width="926" alt="일정2" src="https://github.com/sesac-team-triad/for-pets-android/assets/101933903/b8ae0630-d93a-4dd6-93fa-e80887a8415f">
