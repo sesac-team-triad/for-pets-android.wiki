@@ -6,7 +6,7 @@
 
 <h2>📢 그라운드 룰</a></h2>
   <ul>
-   <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0" target="_blank">그라운드 룰</li>
+   <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0" target="_blank">규칙</li>
   </ul>
 
 <h2> 📅 Daily Scrum </h2>
