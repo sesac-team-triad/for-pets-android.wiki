@@ -14,7 +14,7 @@
 <h2> 👨‍💻 Conventions </h2>
   <ul>
    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#git-convention" target="_blank">Git Convention</li>
-   <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Git Convention</li>
+   <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%93%A4#android-convention" target="_blank">Android Convention</li>
   </ul>
 
 
