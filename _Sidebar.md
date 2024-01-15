@@ -19,4 +19,5 @@
   <ul type="square">
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week1">Week1</a></li>
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week2">Week2</a></li>
+    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week3">Week3</a></li>
   </ul>
