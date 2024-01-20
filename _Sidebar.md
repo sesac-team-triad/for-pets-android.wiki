@@ -18,6 +18,7 @@
 <h3>📅 데일리 스크럼</h3>
   <ul type="square">
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week1">Week1</a></li>
+<li><a https://github.com/sesac-team-triad/for-pets-android/wiki/1%EC%A3%BC%EC%B0%A8-%ED%85%8C%EC%8A%A4%ED%8A%B8> 1주차 테스트 </a></li>
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week2">Week2</a></li>
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/📅-데일리-스크럼#week3">Week3</a></li>
   </ul>
