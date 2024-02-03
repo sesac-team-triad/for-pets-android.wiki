@@ -40,3 +40,4 @@
 **오늘 한 일**
 - <a href="https://drive.google.com/file/d/1etxbG5Zr52X3HYRow3pPLspuJhidW9TR/view">Firebase Database 테이블 회의 (봉사요청, 봉사자, 개인회원, 채팅, 약속 잡기, 이동중)</a>
 - 진행상황 공유
+- 발표 준비 및 공유
