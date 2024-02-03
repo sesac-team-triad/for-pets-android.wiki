@@ -33,3 +33,11 @@
 - Firebase Database 구조 논의 (Appointment, Moving, Chat)
 - 진행상황 공유
 - 약속잡기에 대한 정보 나타내기 (Dialog, 공지사항)
+
+<br>
+
+## 2024-02-01 Day04
+**오늘 한 일**
+- Firebase Database 구조 논의 (Appointment, Moving, Chat)
+- 진행상황 공유
+- 약속잡기에 대한 정보 나타내기 (Dialog, 공지사항)
