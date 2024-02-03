@@ -38,5 +38,5 @@
 
 ## 2024-02-01 Day04
 **오늘 한 일**
-- Firebase Database 테이블 회의 (봉사요청 테이블, 봉사자 테이블, 개인회원 테이블, 채팅 테이블, 약속 잡기 테이블, 이동중 테이블)
+- <a href="https://drive.google.com/file/d/1etxbG5Zr52X3HYRow3pPLspuJhidW9TR/view">Firebase Database 테이블 회의 (봉사요청 테이블, 봉사자 테이블, 개인회원 테이블, 채팅 테이블, 약속 잡기 테이블, 이동중 테이블)</a>
 - 진행상황 공유
