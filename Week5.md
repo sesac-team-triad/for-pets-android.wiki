@@ -40,4 +40,4 @@
 **오늘 한 일**
 - Firebase Database 테이블 회의 (봉사요청 테이블, 봉사자 테이블, 개인회원 테이블, 채팅 테이블, 약속 잡기 테이블, 이동중 테이블)
 - 진행상황 공유
-<img width="410" alt="package" src="https://github.com/sesac-team-triad/for-pets-android/assets/101933903/6a44bcb4-d7b1-465d-a227-299261df5ffe">
+<img width="410" alt="package" src="https://github.com/sesac-team-triad/for-pets-android/assets/101933903/fc985907-9a0e-43c1-9a8d-6888db2343b7">
