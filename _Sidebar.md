@@ -24,4 +24,5 @@
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week4">Week4</a></li>
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week5">Week5</a></li>
     <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week6">Week6</a></li>
+    <li><a href="https://github.com/sesac-team-triad/for-pets-android/wiki/Week7">Week7</a></li>
   </ul>
